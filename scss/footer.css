@@ -1,0 +1,135 @@
+.footer {
+  background-color: #202020;
+}
+.footer__container, .footer__left, .footer__right {
+  display: flex;
+}
+.footer__container, .footer__right {
+  align-items: center;
+}
+.footer__container {
+  justify-content: space-between;
+}
+.footer__container_desk {
+  padding-top: 21px;
+  padding-bottom: 21px;
+}
+.footer__container_tablet {
+  padding-top: 15px;
+  padding-bottom: 12px;
+}
+.footer__left {
+  flex-direction: column;
+}
+.footer__right {
+  flex-direction: row;
+  justify-content: space-between;
+  width: 854px;
+}
+.footer__null {
+  display: none;
+}
+.footer__logo {
+  margin-bottom: 6px;
+}
+.footer__company {
+  font-family: "TTFirsNeue", sans-serif;
+  font-size: 14px;
+  line-height: 18px;
+}
+.footer__quote {
+  width: 361px;
+  padding-left: 0;
+  padding-top: 2px;
+}
+.footer__text {
+  color: #cacaca;
+}
+.footer__name {
+  color: #666666;
+  font-style: normal;
+}
+.footer__text, .footer__name, .footer__more {
+  font-family: "Roboto", sans-serif;
+}
+.footer__more {
+  font-size: 16px;
+  line-height: 22px;
+  margin-bottom: 8px;
+}
+.footer__mobile {
+  display: none;
+  background-color: #4a4a4a;
+}
+
+@media (max-width: 1024px) {
+  .footer__container_desk {
+    padding-top: 26px;
+    padding-bottom: 9px;
+  }
+  .footer__null {
+    display: inherit;
+  }
+  .footer__left {
+    width: 286px;
+  }
+  .footer__null {
+    width: 8%;
+  }
+  .footer__quote {
+    padding-top: 0;
+  }
+}
+@media (max-width: 900px) {
+  .footer__container_desk {
+    padding-bottom: 22px;
+  }
+  .footer__quote {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .footer__right {
+    width: 560px;
+  }
+}
+@media (max-width: 576px) {
+  .footer__container {
+    justify-content: center;
+  }
+  .footer__container_desk {
+    flex-direction: column;
+    padding-top: 31px;
+    padding-bottom: 0;
+  }
+  .footer__container_tablet {
+    padding-top: 14px;
+  }
+  .footer__logo {
+    margin-bottom: 4px;
+  }
+  .footer__left_desk {
+    display: none;
+  }
+  .footer__left_mobile {
+    align-items: center;
+  }
+  .footer__null {
+    display: none;
+  }
+  .footer__right {
+    width: 100vh;
+    justify-content: center;
+    margin-bottom: 35px;
+  }
+  .footer__quote {
+    display: none;
+  }
+  .footer__mobile {
+    width: 100vh;
+    display: block;
+  }
+  .footer__company {
+    font-size: 10px;
+  }
+}/*# sourceMappingURL=footer.css.map */
